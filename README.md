@@ -4,6 +4,8 @@ I'm a senior software engineer in Saskatoon, Canada. I've been building web apps
 
 Right now I work on a TypeScript app at CareNext: React and Tailwind on the front end, Node.js, Express and PostgreSQL on Google Cloud behind it.
 
-I've also worked with Springloaded, Viamo, Fave and AirAsia RedTix, mostly in React, Vue and Laravel.
+I've also worked with Springloaded, Viamo, Fave and AirAsia RedTix, mostly in React, Vue and Laravel. At Viamo I cut average API response times by 65% by fixing slow database queries.
 
-Most of my code is in private company repos. If you want to talk, [LinkedIn](https://www.linkedin.com/in/safian/) is the best place.
+Most of my code is in private company repos, but some is public. At Fave I started the team's React component library, [Fave UI](https://github.com/kfit-dev/ui-components), and I'm its top contributor. I've also had small fixes merged into the React, Vue, Next.js and Tailwind CSS docs.
+
+If you want to talk, [LinkedIn](https://www.linkedin.com/in/safian/) is the best place.
